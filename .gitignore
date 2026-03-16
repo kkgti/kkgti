@@ -1,0 +1,19 @@
+# Cocos Creator generated
+library/
+temp/
+local/
+build/
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cocos Creator editor cache
+.creator/asset-db/
